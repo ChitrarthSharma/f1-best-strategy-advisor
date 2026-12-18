@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.venv/
+F1_Advisor.zip
